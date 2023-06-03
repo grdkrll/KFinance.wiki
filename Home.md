@@ -1,6 +1,6 @@
 # The Goal
 
-The Project was created to allow tracking finances of both a single person and a group of people (that leave together in a dorm room, for example)
+The Project was created to allow tracking finances of both a single person and a group of people (that live together in a dorm room, for example)
 
 # Functionality
 
