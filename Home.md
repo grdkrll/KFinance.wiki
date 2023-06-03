@@ -1,3 +1,28 @@
+# The Goal
+
+The Project was created to allow tracking finances of both a single person and a group of people (that leave together in a dorm room, for example)
+
+# Functionality
+
+## Users
+
+* Create a User Account
+* Change User Account Data
+* Login into an already created Account
+* Create a User Account / Login into an Account via Google One Tap Auth
+
+## Transactions
+
+* Create a New Transaction (as both a User alone and a Group)
+* Get a Page of Transactions (a partial List of All Transactions) of both a User and a Group (with filtering via Categories and Time Periods)
+* Get a Total Sum of Transactions of both a User and a Group (with filtering via Categories and Time Periods)
+
+## Groups
+
+* Create a Group
+* Change Group Data
+* Join into a Group
+
 # How to run the backend app
 
 In order to run the app you need Google API token and a MySQL database instance.
