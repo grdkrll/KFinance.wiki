@@ -23,6 +23,14 @@ The Project was created to allow tracking finances of both a single person and a
 * Change Group Data
 * Join into a Group
 
+# Documentation
+
+To Generate documentation for the project run at the root of the project
+```console
+./gradlew dokkaHtml
+```
+> Documentation will be generated in the build/dokka/html folder
+
 # How to run the backend app
 
 In order to run the app you need Google API token and a MySQL database instance.
